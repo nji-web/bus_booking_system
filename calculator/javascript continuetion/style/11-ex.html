@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>11</title>
+    </head>
+    <body>
+    <script>
+const num = [10,20,30];
+num[2]=99;
+console.log(num);
+console.log(arrSwap(num));
+
+function getLastvalue(num){
+    for(let i=0;i<num.length;i++){
+        const lastindex=num.length-1;
+        return num[lastindex];
+    }
+    
+}
+ function arrSwap(num){
+    const lastindex=num.length-1;
+    const firstindex=0;
+    const temp=num[firstindex];
+    num[firstindex]=num[lastindex];
+    num[lastindex]=temp;
+    getLastvalue(num);
+    return num;
+ }
+const count = [1,2,3,4,5,6,7,8,9,10];
+countNum();
+function countNum(){
+for(let i=0; i < count.length; i= i - 1){
+    const value = count[i];
+    console.log(value);
+}
+}
+    </script>
+    </body>
+      </html>

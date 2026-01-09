@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>exercise on arrays and loops</title>
+        </head>
+        <body>
+            <script>
+                function doubleArray(search){
+                const myArray=[];
+                for(let i=0; i < search.length; i++){
+                    const string= search[i];
+                    if(string === 'search'){
+                      console.log(i);
+                      break;
+                    }else if(!'search'){
+                        console.log(-1);
+                    }
+                }
+                }
+                doubleArray(['hello','world','search','good','search']);
+
+                    
+                function findIndex(array,word){
+                    for(let i=0; i<array.length;i++){
+                        const arr=array[i];
+                    if(arr === word){
+                 return 1;
+                    }else {
+                 return -1;
+                    }
+                  
+                    }
+                }
+               console.log(findIndex(['green','blue'],'red'));
+    
+           function findFix(fix,wor){
+                    for(let i=0; i<fix.length;i++){
+                        const place=fix[i];
+                       if(fix){
+                      wor = fix[i-1];
+                      console.log(wor);
+                       }
+                  
+                    }
+                }
+               console.log(findFix(['green','blue','green','red']));
+            </script>
+        </body>
+</html>
