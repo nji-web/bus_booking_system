@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>advanced-function</title>
+    </head>
+    <body>
+        <button class="js-button">Click</button>
+    <script>
+        /*
+        const eventListener=()=>{
+    console.log('click');
+};
+const buttonElement=document.querySelector('.js-button');
+buttonElement.addEventListener('click',eventListener
+);// this is a better of doing the onclick
+
+buttonElement.removeEventListener('click',eventListener)// this will remove the event Listener
+
+buttonElement.addEventListener('click',()=>{
+    console.log('click 2');
+});// and it  can use multiple event
+        /*
+function greeting(){
+    console.log('hello');
+}
+greeting();
+
+const function1 = function greeting(){
+    console.log('hello2');
+}
+console.log(function1);//function can be stored in a varaible because function are values
+console.log(typeof function1 );
+function1();
+
+
+const object1={
+    num:2,
+    greet: function greeting(){
+        console.log('hello3');
+    }
+};
+object1.greet();
+
+function display(param){
+console.log(param);
+}
+display(2);
+
+
+function run(param){
+    param();
+}
+run(function(){
+    console.log('hello4')
+});
+*/
+/*
+setTimeout(function(){
+console.log('timeout');
+console.log('timeout2');//this will console.log the code after 3300 milisecond
+
+},3300
+);
+
+console.log('next line');
+
+
+setInterval(function(){
+    console.log('interval');
+},3000);//this will console.log the code after every 3s
+console.log('after interval');
+*/
+
+
+/*
+[
+    'make dinner',
+    'wash dishes',
+    'wash youtube'
+].forEach((value,index)=> {
+    if(value=== 'wash dishes'){
+        return;//this will skip wash dishes and it is the same as continue in loop
+    }
+    console.log(value);//for each will loop through the array and console.log each value
+    console.log(index);// this will console.log the indx of each value
+});
+
+// ARROW FUNCTIONS
+const arrowFunction = () => {
+    console.log('hello');
+} 
+arrowFunction();// this is the same as regular function
+
+const oneParam= (param) => {
+    console.log(param + 1);
+}
+oneParam(2);
+
+const oneLine = () =>2+3;//this will return 5 instaed of writing return 2+3
+console.log(oneLine());
+
+*/
+console.log([1,-3,5].filter((value,index)=>{
+    /*
+    if(value >= 0){
+        
+        return true;
+    }else{
+        return false;
+    }
+        */
+       return value >=0;
+}));//this filter out the negative number from the array
+console.log([1,2,3].map((value,index)=>{
+return value*2;
+}));//this will multiply each value in the array by 2
+    </script>
+    </body>
+      </html>

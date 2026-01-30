@@ -8,7 +8,7 @@ rating:{
 priceCent:1090
 
 },{
-    image:'images/products/intermediate-composite-basketball.jpg',
+     image:'images/products/intermediate-composite-basketball.jpg',
     name: 'Intermediate Size Basketball',
     rating:{
         stars:4,
@@ -71,7 +71,7 @@ productsHtml +=`
 
           <div class="product-spacer"></div>
 
-          <div class="added-to-cart">
+          <div class="added-to-cart js-added-to-cart-${product.id}">
             <img src="images/icons/checkmark.png">
             Added
           </div>
@@ -86,7 +86,7 @@ productsHtml +=`
 
 });
 document.querySelector('.js-products-grid').innerHTML=productsHtml;
-
+const addedMessageTimeouts={};
 document.querySelectorAll('.js-add-to-cart')
 .forEach((button)=>{
 button.addEventListener('click',()=>{
@@ -100,12 +100,18 @@ if(productId===item.productId){
 }
 });
 
+
+
+
  const quantitySelector= document.querySelector(`.js-quantity-selector-${productId}`);
+ 
  const quantity=Number(quantitySelector.value);
  //we get the value of the quantity selector and convert it to a number//
 if(matchingItem){
   matchingItem.quantity =+ quantity;
+
 }else{
+  display='';
   cart.push({
 productId:productId,
 quantity:quantity
@@ -118,7 +124,19 @@ cartQuantity +=item.quantity;
 });
 document.querySelector('.js-cart-quantity').innerHTML=cartQuantity;
 //this will update the cart number in the html//
+const addedMessage=document.querySelector(`.js-added-to-cart-${productId}`);
+addedMessage.classList.add('added-to-cart-visible');
+//classlist.add is used to add a class
+const previousTimeoutId= addedMessageTimeouts[productId];
+if(previousTimeoutId){
+  clearTimeout(previousTimeoutId);
+}
+const timeoutId=
+setTimeout(()=> {
+addedMessage.classList.remove('added-to-cart-visible');
+},2000);
 
+previousTimeoutId= addedMessageTimeouts[productId]= timeoutId;
 });
 });
 
