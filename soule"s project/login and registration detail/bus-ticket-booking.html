@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+<title>Bus Ticket Booking</title>
+<style>
+    /*basic styling to center  the form on the page*/
+    body{
+        font-family:Arail,sans-serif;
+        background:url(https://images.unsplash.com/photo-1579267217516-b73084bd79a6?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+        display:flex;
+        justify-content:center;
+        align-items: center;
+        height: 100vh;
+        margin:0;
+    }
+    /* container for the form*/
+    .Ticket-container{
+background-color: rgb(11, 11, 154);
+padding: 0 30px;
+border-radius:8px ;
+box-shadow: 0 4px 10px rgb(0,0,0,1);
+width:100%;
+max-width: 400px;
+    }
+    h2{
+text-align: center;
+color: white;
+
+    }
+    /* styling input fields*/
+    .select-1{
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;/*ensures padding deosnt affect width*/
+
+    }
+    /*styling login button*/
+    .button{
+        width: 100%;
+        padding: 12px;
+        background-color:rgb(130, 130, 238);
+        color:white;
+        border:none;
+        border-radius: 4px;
+        cursor: pointer;
+       font-size: 16px;
+
+    }
+    button:hover{
+        background:linear-gradient(to right,rgb(9, 139, 9) 50%,rgb(9, 139, 9) 50%) ;
+    }
+    p{
+    color:#007bff;
+    text-decoration:none;
+    display:flex;
+    margin-left: 80px;
+    }
+    .image-1{
+        border-radius: 9px;
+    }
+    </style>
+    </head>
+    <body>
+<div class="Ticket-container">
+     <img class="image-1" src="images/Screenshot 2026-02-10 4.23.07 PM.png" alt="logo" style="display:inline-block;
+    margin-left:90px;">
+    <h2>Bus Booking Ticket</h2>
+    <!--form element-->
+    <form action="/Ticket-process" method="POST">
+        <!-- action attribute specifies where to send the form data when submitted
+        method attribute specifies the Http method to use when sending form data to the serveir--> 
+
+    <label for="to">Select-destination:</label>
+    <select class="select-1" id="to">
+
+     <option value="simeyong">Select-destination</option>
+     <option value="Etokose">Etokose</option>
+      <option value="Gros-bouquer">Gros-bouquer</option>
+       <option value="Van">Van</option>
+        <option value="Mbamkolo">Mbankolo</option>
+        <option value="carrier">carrier</option>
+         <option value="simeyong">Nsimalent</option>
+         <option value="carrefour-express">carrefour-express</option>
+         </select>
+         <!--i have to add javascript for this time of journey -->
+         <label for="time">Time of journey:</label>
+         <input type="time" class="select-1" id="time">
+         <label for="name">Name:</label>
+         <input type="text" class="select-1" id="name" placeholder="enter name...">
+         <label for="date">Date of journey:</label>      
+        <input type="date" class="select-1" id="date">
+        <label for="phone">phone:</label>      
+      <input type="text" class="select-1" id="phone" placeholder="enter number..">
+<label for="seat">Select-seat</label>
+<div class="select-1" id="select-seat" style="
+background-color: white;
+" placeholder="choose seat">Choosen-seat </div>
+
+<input type="checkbox"  id="male">Male    
+<input type="checkbox" id="female">Female    
+<button class="button">Book-Ticket</button>
+</form>
+<div class="footer links">
+    <a style="
+        display: flex;
+        justify-content: center;
+        margin-top: 4px;
+        background-color: white;
+        color:black;
+        text-decoration: none;
+font-weight: bold;
+        " href="bus-interface.html">Back-To-Home</a>
+    <p>Thanks For Using our services !!! 
+        </p>
+        
+    </div>
+</div>
+<script src="script/ticketing.js"></script>
+    </body>
+    </html>
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
